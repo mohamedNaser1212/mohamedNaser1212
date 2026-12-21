@@ -39,12 +39,7 @@ More project details are on my [portfolio](https://mohamednasser-cyber.web.app/)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-0F172A?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## GitHub
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=mohamedNaser1212&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedNaser1212&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
-
-</div>
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-111827?style=for-the-badge)
+![Payments](https://img.shields.io/badge/Payments-0F766E?style=for-the-badge)
+![FCM](https://img.shields.io/badge/FCM-FFA000?style=for-the-badge)
+![LiveKit](https://img.shields.io/badge/LiveKit-111827?style=for-the-badge)
