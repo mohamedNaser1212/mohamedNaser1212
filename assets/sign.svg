@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170" role="img" aria-label="Mohamed — Building iOS and Android apps ready for release">
+  <rect x=".5" y=".5" width="879" height="169" rx="18" fill="#0e0f13" stroke="#2a2d36"/>
+  <text x="440" y="92" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif" font-size="58" font-style="italic" fill="#e3b25b" text-anchor="middle">Mohamed</text>
+  <path d="M310 110 C 400 98, 500 120, 580 104" fill="none" stroke="#e3b25b" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="440" y="142" font-family="'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif" font-size="16" font-style="italic" fill="#9a958b" text-anchor="middle">Building iOS and Android apps ready for release</text>
+</svg>

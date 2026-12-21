@@ -1,45 +1,74 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/hero.png" width="100%" alt="Mohamed Nasser AbdelMonem — Flutter Developer — Building iOS and Android apps ready for release" />
+</p>
 
-# Mohamed Nasser AbdelMonem
+<p align="center">
+  <a href="https://mohamednasser-cyber.web.app/"><img src="https://img.shields.io/badge/Portfolio-mohamednasser--cyber.web.app-e3b25b?style=for-the-badge&labelColor=1e1b4b" alt="Portfolio: mohamednasser-cyber.web.app" /></a>
+  <a href="https://github.com/mohamedNaser1212"><img src="https://img.shields.io/badge/GitHub-mohamedNaser1212-e3b25b?style=for-the-badge&labelColor=1e1b4b&logo=github&logoColor=white" alt="GitHub: mohamedNaser1212" /></a>
+</p>
 
-**Flutter Developer** building iOS and Android apps ready for release
+<p align="center">
+  <img src="./assets/proof.png" width="100%" alt="Mohamed Nasser on GitHub: contributions, stars, public repositories, and longest streak" />
+</p>
 
-Alexandria, Egypt
+<p align="center">
+  <img src="./assets/chapter-01.png" width="100%" alt="01 About — Hello, I'm Mohamed." />
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamednasser-cyber.web.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-nasser-641a13303/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nasergamal33e@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/16gS5e2uLH/)
+Flutter developer based in Alexandria, Egypt, working at Algorithm for Integrated Solutions. I ship iOS and Android apps with Dart, BLoC, and Firebase, from booking and payments to chat and live sessions. 35 public repositories so far.
 
-</div>
+<p align="center">
+  <img src="./assets/chapter-02.png" width="100%" alt="02 Selected work — Products, not assignments." />
+</p>
 
-## About
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.algo.etmaen"><img src="./assets/project-01.png" width="100%" alt="Etmaen: counseling app for booking, payments, chat, and live sessions" /></a>
+</p>
 
-I am a Flutter developer at **Algorithm for Integrated Solutions**. I build and ship mobile apps for iOS and Android, from booking and payments to chat, notifications, and live sessions.
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.algo.rifq"><img src="./assets/project-02.png" width="100%" alt="Rifq: specialist booking with assessments, chat, and wallet payments" /></a>
+</p>
 
-I work with BLoC, REST APIs, and Firebase, and I keep improving apps after release based on user feedback.
+<p align="center">
+  <a href="https://apps.apple.com/us/app/fitlife-nutrition-and-fitness/id6450390199"><img src="./assets/project-03.png" width="100%" alt="FitLife: fitness and nutrition app with workouts, recipes, and progress tracking" /></a>
+</p>
 
-## Featured work
+Also shipped [Issue Tracker](https://play.google.com/store/apps/details?id=com.algo.issueTracker) and [IHommers](https://play.google.com/store/apps/details?id=com.Algo.new_ihomers). More work is on the [portfolio](https://mohamednasser-cyber.web.app/).
 
-| Project | What it is | Store |
-| --- | --- | --- |
-| **Etmaen** | Family counseling app for booking, payments, chat, and video sessions | [Google Play](https://play.google.com/store/apps/details?id=com.algo.etmaen) |
-| **Rifq** | Specialist booking app with assessments, chat, and wallet payments | [Google Play](https://play.google.com/store/apps/details?id=com.algo.rifq) |
-| **Issue Tracker** | Client app for reporting bugs and following support tickets | [Google Play](https://play.google.com/store/apps/details?id=com.algo.issueTracker) |
-| **IHommers** | Logistics app for tracking flights, drivers, and deliveries | [Google Play](https://play.google.com/store/apps/details?id=com.Algo.new_ihomers) |
-| **FitLife** | Fitness and nutrition app with workouts, recipes, and progress tracking | [App Store](https://apps.apple.com/us/app/fitlife-nutrition-and-fitness/id6450390199) |
+<p align="center">
+  <img src="./assets/chapter-03.png" width="100%" alt="03 Toolkit — The tools I reach for." />
+</p>
 
-More project details are on my [portfolio](https://mohamednasser-cyber.web.app/).
+<p align="center">Languages</p>
 
-## Tech stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git&theme=dark&perline=12" alt="Flutter, Dart, Firebase, Git" />
+</p>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![BLoC](https://img.shields.io/badge/BLoC-5C6BC0?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0F172A?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-111827?style=for-the-badge)
-![Payments](https://img.shields.io/badge/Payments-0F766E?style=for-the-badge)
-![FCM](https://img.shields.io/badge/FCM-FFA000?style=for-the-badge)
-![LiveKit](https://img.shields.io/badge/LiveKit-111827?style=for-the-badge)
+<p align="center">Tools</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=androidstudio,apple,vscode,figma&theme=dark&perline=12" alt="Android Studio, Apple, VS Code, Figma" />
+</p>
+
+<p align="center">
+  <img src="./assets/chapter-04.png" width="100%" alt="04 Commit log — A year of building." />
+</p>
+
+<p align="center">
+  <img src="./assets/commits.png" width="100%" alt="A year on GitHub: contributions, active days, longest streak, and busiest day" />
+</p>
+
+<p align="center">
+  <img src="./assets/chapter-05.png" width="100%" alt="05 Connect — Let's build something worth explaining." />
+</p>
+
+<p align="center">
+  <a href="https://mohamednasser-cyber.web.app/"><img src="https://img.shields.io/badge/Portfolio-mohamednasser--cyber.web.app-e3b25b?style=for-the-badge&labelColor=1e1b4b" alt="Portfolio: mohamednasser-cyber.web.app" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-nasser-641a13303/"><img src="https://img.shields.io/badge/LinkedIn-mohamed--nasser-e3b25b?style=for-the-badge&labelColor=1e1b4b&logo=linkedin&logoColor=white" alt="LinkedIn: mohamed-nasser" /></a>
+  <a href="mailto:nasergamal33e@gmail.com"><img src="https://img.shields.io/badge/Email-nasergamal33e%40gmail.com-e3b25b?style=for-the-badge&labelColor=1e1b4b&logo=gmail&logoColor=white" alt="Email: nasergamal33e@gmail.com" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/sign.png" width="100%" alt="Mohamed — Building iOS and Android apps ready for release" />
+</p>
