@@ -33,7 +33,7 @@ Flutter developer based in Alexandria, Egypt, working at Algorithm for Integrate
   <a href="https://apps.apple.com/us/app/fitlife-nutrition-and-fitness/id6450390199"><img src="./assets/project-03.png" width="100%" alt="FitLife: fitness and nutrition app with workouts, recipes, and progress tracking" /></a>
 </p>
 
-Also shipped [Issue Tracker](https://play.google.com/store/apps/details?id=com.algo.issueTracker) and [IHommers](https://play.google.com/store/apps/details?id=com.Algo.new_ihomers). More work is on the [portfolio](https://mohamednasser-cyber.web.app/).
+Also shipped [Issue Tracker](https://play.google.com/store/apps/details?id=com.algo.issueTracker). More work is on the [portfolio](https://mohamednasser-cyber.web.app/).
 
 <p align="center">
   <img src="./assets/chapter-03.png" width="100%" alt="03 Toolkit — The tools I reach for." />
