@@ -26,10 +26,6 @@ Flutter developer based in Alexandria, Egypt, working at Algorithm for Integrate
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.algo.rifq"><img src="./assets/project-02.png" width="100%" alt="Rifq: specialist booking with assessments, chat, and wallet payments" /></a>
-</p>
-
-<p align="center">
   <a href="https://apps.apple.com/us/app/fitlife-nutrition-and-fitness/id6450390199"><img src="./assets/project-03.png" width="100%" alt="FitLife: fitness and nutrition app with workouts, recipes, and progress tracking" /></a>
 </p>
 
